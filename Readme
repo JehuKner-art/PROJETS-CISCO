@@ -1,0 +1,86 @@
+# 🌐 PROJETS CISCO — Labs & Architectures Réseau
+
+Bienvenue sur ce dépôt dédié à mes projets et laboratoires Cisco. 
+Chaque projet documente une architecture réseau concrète, un scénario de configuration ou une mise en œuvre de technologies Cisco, 
+avec pour objectif de reproduire des cas réels d'entreprise.
+
+---
+
+## 👋 Bonjour, je suis Eric Kouame
+
+**Cisco PreSales & Systems Engineer | Cybersecurity Enthusiast**
+
+📍 **Abidjan, Côte d'Ivoire** — Ouvert au travail (sur site / hybride)
+🔗 [Profil LinkedIn](https://linkedin.com/in/ngouanlessa-eric-kouame-5a9890127)
+
+---
+
+## 💡 À propos de moi
+
+> ✏️ *À compléter avec la section « À propos » de votre profil LinkedIn. Exemple de structure :*
+>
+> Ingénieur systèmes et réseaux spécialisé dans les solutions Cisco, j'accompagne les entreprises dans la conception, l'architecture et l'exploitation de leurs infrastructures réseau. Mon parcours couvre [X années] d'expérience sur [technologies : routing & switching, datacenter, SD-WAN, sécurité...].
+
+---
+
+## 🛠️ Domaines d'expertise & compétences
+
+**Périmètres techniques :** Networking & Cybersécurité
+
+**Savoir-faire :**
+- Évaluation des besoins
+- Architecture de solutions
+- Exploitation
+- Présentations techniques
+- Support aux partenaires
+
+> ✏️ *À compléter avec les compétences listées sur LinkedIn, par exemple :*
+> - Routing & Switching (OSPF, EIGRP, BGP, VLAN, STP, EtherChannel...)
+> - Sécurité (VPN IPsec, ACL, firewall...)
+> - SD-WAN, Data Center, Wireless
+> - Cisco IOS / IOS-XE / NX-OS
+> - Outils : EVE-NG, GNS3, Wireshark...
+
+---
+
+## 🏆 Certifications & formations
+
+| Certification | Statut |
+| :--- | :--- |
+| CCNP Enterprise |  Obtenue |
+
+---
+
+## 🎯 Objectifs
+
+> ✏️ *À compléter avec vos objectifs professionnels tels que présentés sur LinkedIn (évolution de carrière, spécialisation, etc.)*
+
+---
+
+## 🧪 Les projets / laboratoires
+
+Chaque projet est conçu à partir de l'émulateur **EVE-NG** (ou GNS3). En plus du fichier PDF de documentation, une vidéo et les fichiers de projet sont disponibles.
+
+
+---
+
+## ⚙️ Prérequis EVE-NG
+
+Pour ouvrir les projets, vous devez disposer des images suivantes :
+
+> ✏️ *Adaptez cette liste aux images réellement utilisées dans vos labs Cisco. Exemple :*
+
+1. **Cisco Routers :** `L3_ADVENTERPRISEK9_MS_15.5_2T.bin`
+2. **Cisco Switches :** `X_86_64_crb_linux_l2_adventerprisek9-ms.bin`
+3. **VPC :** fournis par défaut avec le package d'installation
+4. **[Autre équipement] :** [image correspondante]
+
+---
+
+## 📫 Contact
+
+Si vous avez des projets sur cette thématique, je suis joignable sur [LinkedIn](https://linkedin.com/in/ngouanlessa-eric-kouame-5a9890127) !
+
+---
+
+*Dernière mise à jour : novembre 2026*
