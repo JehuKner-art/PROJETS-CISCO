@@ -1,65 +1,81 @@
-<div align="center">
+🌐 PROJETS CISCO — Labs & Architectures Réseau
 
-# 🌐 PROJETS CISCO — Labs & Architectures Réseau
+---
 
-### 👋 Bonjour, je suis Eric Kouamé
+👋 Bonjour, je suis Eric Kouamé
 
-**INGÉNIEUR RÉSEAU & SÉCURITÉ CISCO** | *Cybersecurity Enthusiast*
+INGENIEUR RESEAU & SECURITE Cisco | Cybersecurity Enthusiast
 
-📍 Abidjan, Côte d'Ivoire
+📍 Abidjan, Côte d'Ivoire 
 🔗 [Profil LinkedIn](https://linkedin.com/in/ngouanlessa-eric-kouame-5a9890127)
 
-</div>
+---
+
+💡 À propos de moi
+
+> ✏️ Ingénieur systèmes et réseaux spécialisé dans les solutions Cisco, j'accompagne les entreprises dans la conception et 
+  l'exploitation de leurs infrastructures réseau. Mon parcours couvre + 4 années d'expérience sur les technologies : routing 
+  & switching, datacenter, SD-WAN, sécurité...].
 
 ---
 
-## 💡 À propos de moi
+🛠️ Domaines d'expertise & compétences
 
-> ✏️ Ingénieur systèmes et réseaux spécialisé dans les solutions Cisco, j'accompagne les entreprises dans la conception et l'exploitation de leurs infrastructures réseau. Mon parcours couvre plus de 4 années d'expérience sur les technologies : routing & switching, datacenter, SD-WAN, sécurité...
+Périmètres techniques : Networking & Cybersécurité
 
----
+Savoir-faire :
+- Évaluation des besoins
+- Architecture de solutions
+- Exploitation
+- Présentations techniques
+- Support aux partenaires
 
-## 🛠️ Domaines d'expertise & compétences
-
-**Périmètres techniques :** Networking & Cybersécurité
-
-**Savoir-faire :**
-* Évaluation des besoins
-* Architecture de solutions
-* Exploitation
-* Présentations techniques
-* Support aux partenaires
-
-**Compétences techniques :**
-* **Routing & Switching** : OSPF, EIGRP, BGP, VLAN, STP, EtherChannel...
-* **Sécurité** : VPN IPsec, ACL, Firewall...
-* **Autres** : SD-WAN, Data Center, Wireless
-* **Systèmes** : Cisco IOS / IOS-XE / NX-OS
-* **Outils** : EVE-NG, GNS3, Wireshark, MobaXterm...
+✏️ Compétences :
+- Routing & Switching (OSPF, EIGRP, BGP, VLAN, STP, EtherChannel...)
+- Sécurité (VPN IPsec, ACL, firewall...)
+- SD-WAN, Data Center, Wireless
+- Cisco IOS / IOS-XE / NX-OS
+- Outils : EVE-NG, GNS3, Wireshark, MobaXterm...
 
 ---
 
-## 🏆 Certifications & Formations
+🏆 Certifications & Formations
 
-* ✅ **CCNP Enterprise** *(Obtenue)*
-* ✅ **CCNP Security** *(Obtenue)*
-
----
-
-## 🎯 Objectifs
-
-> ✏️ Reproduire des cas réels d'entreprise. Chaque projet documente une architecture réseau, un scénario de configuration ou une mise en œuvre de technologies Cisco.
+  - CCNP Enterprise
+  - CCNP Security
 
 ---
 
-## 🧪 Les projets / laboratoires
+🎯 Objectifs
 
-Chaque projet est conçu à partir de l'émulateur **EVE-NG** (ou GNS3). En plus du fichier PDF de documentation, une vidéo et les fichiers de projet sont disponibles.
+✏️ Reproduire des cas réels d'entreprise. Chaque projet documente une architecture réseau, un scénario de configuration 
+ou une mise en œuvre de technologies Cisco.
 
-### ⚙️ Prérequis EVE-NG
+---
+
+🧪 Les projets / laboratoires
+
+Chaque projet est conçu à partir de l'émulateur EVE-NG (ou GNS3). En plus du fichier PDF de documentation, une vidéo et 
+les fichiers de projet sont disponibles.
+
+---
+
+⚙️ Prérequis EVE-NG
 
 Pour ouvrir les projets, vous devez disposer des images suivantes :
 
-1. **Cisco Routers** : 
-   ```text
-   i86bi_LinuxL3-AdvEnterpriseK9-M2_157_3_May_2018.bin
+✏️ Adaptez cette liste aux images réellement utilisées dans vos labs Cisco. Exemple :
+
+1. Cisco Routers : `i86bi_LinuxL3-AdvEnterpriseK9-M2_157_3_May_2018.bin`
+2. Cisco Switches : `i86bi_linux_l2-adventerprisek9-ms.SSA.high_iron_20190423.bin `
+3. VPC : fournis par défaut avec le package d'installation
+
+---
+
+📫 Contact
+
+Si vous avez des projets sur cette thématique, je suis joignable sur [LinkedIn](https://linkedin.com/in/ngouanlessa-eric-kouame-5a9890127) !
+
+---
+
+Dernière mise à jour : Décembre 2026
