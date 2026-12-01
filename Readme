@@ -1,8 +1,8 @@
-# 🌐 PROJETS CISCO — Labs & Architectures Réseau
+🌐 PROJETS CISCO — Labs & Architectures Réseau
 
 ---
 
-## 👋 Bonjour, je suis Eric Kouamé
+👋 Bonjour, je suis Eric Kouamé
 
 INGENIEUR RESEAU & SECURITE Cisco | Cybersecurity Enthusiast
 
@@ -11,7 +11,7 @@ INGENIEUR RESEAU & SECURITE Cisco | Cybersecurity Enthusiast
 
 ---
 
-## 💡 À propos de moi
+💡 À propos de moi
 
 > ✏️ Ingénieur systèmes et réseaux spécialisé dans les solutions Cisco, j'accompagne les entreprises dans la conception et 
   l'exploitation de leurs infrastructures réseau. Mon parcours couvre + 4 années d'expérience sur les technologies : routing 
@@ -19,18 +19,18 @@ INGENIEUR RESEAU & SECURITE Cisco | Cybersecurity Enthusiast
 
 ---
 
-## 🛠️ Domaines d'expertise & compétences
+🛠️ Domaines d'expertise & compétences
 
 Périmètres techniques : Networking & Cybersécurité
 
-**Savoir-faire :**
+Savoir-faire :
 - Évaluation des besoins
 - Architecture de solutions
 - Exploitation
 - Présentations techniques
 - Support aux partenaires
 
-> ✏️ *À compléter avec les compétences listées sur LinkedIn, par exemple :*
+> ✏️ Compétences :
 > - Routing & Switching (OSPF, EIGRP, BGP, VLAN, STP, EtherChannel...)
 > - Sécurité (VPN IPsec, ACL, firewall...)
 > - SD-WAN, Data Center, Wireless
@@ -39,44 +39,43 @@ Périmètres techniques : Networking & Cybersécurité
 
 ---
 
-## 🏆 Certifications & Formations
+🏆 Certifications & Formations
 
-*   **CCNP Enterprise** 
-*   **CCNP Security** 
-
----
-
-## 🎯 Objectifs
-
-> ✏️ *  Reproduire des cas réels d'entreprise. Chaque projet documente une architecture réseau, un scénario de configuration 
-ou une mise en œuvre de technologies Cisco. *
+  - CCNP Enterprise
+  - CCNP Security
 
 ---
 
-## 🧪 Les projets / laboratoires
+🎯 Objectifs
 
-Chaque projet est conçu à partir de l'émulateur **EVE-NG** (ou GNS3). En plus du fichier PDF de documentation, une vidéo et 
+✏️ Reproduire des cas réels d'entreprise. Chaque projet documente une architecture réseau, un scénario de configuration 
+ou une mise en œuvre de technologies Cisco.
+
+---
+
+🧪 Les projets / laboratoires
+
+Chaque projet est conçu à partir de l'émulateur EVE-NG (ou GNS3). En plus du fichier PDF de documentation, une vidéo et 
 les fichiers de projet sont disponibles.
 
 ---
 
-## ⚙️ Prérequis EVE-NG
+⚙️ Prérequis EVE-NG
 
 Pour ouvrir les projets, vous devez disposer des images suivantes :
 
-> ✏️ *Adaptez cette liste aux images réellement utilisées dans vos labs Cisco. Exemple :*
+✏️ Adaptez cette liste aux images réellement utilisées dans vos labs Cisco. Exemple :
 
-1. **Cisco Routers :** `i86bi_LinuxL3-AdvEnterpriseK9-M2_157_3_May_2018.bin`
-2. **Cisco Switches :** `i86bi_linux_l2-adventerprisek9-ms.SSA.high_iron_20190423.bin `
-3. **VPC :** fournis par défaut avec le package d'installation
-
+1. Cisco Routers : `i86bi_LinuxL3-AdvEnterpriseK9-M2_157_3_May_2018.bin`
+2. Cisco Switches : `i86bi_linux_l2-adventerprisek9-ms.SSA.high_iron_20190423.bin `
+3. VPC : fournis par défaut avec le package d'installation
 
 ---
 
-## 📫 Contact
+📫 Contact
 
 Si vous avez des projets sur cette thématique, je suis joignable sur [LinkedIn](https://linkedin.com/in/ngouanlessa-eric-kouame-5a9890127) !
 
 ---
 
-*Dernière mise à jour : Décembre 2026*
+Dernière mise à jour : Décembre 2026
