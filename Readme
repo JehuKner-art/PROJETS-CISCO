@@ -13,11 +13,9 @@
 
 ## 💡 À propos de moi
 
-> ✏️ *À compléter avec la section « À propos » de votre profil LinkedIn. Exemple de structure :*
->
-> Ingénieur systèmes et réseaux spécialisé dans les solutions Cisco, j'accompagne les entreprises dans la conception et 
+> ✏️ * Ingénieur systèmes et réseaux spécialisé dans les solutions Cisco, j'accompagne les entreprises dans la conception et 
   l'exploitation de leurs infrastructures réseau. Mon parcours couvre + 4 années d'expérience sur les technologies : routing 
-  & switching, datacenter, SD-WAN, sécurité...].
+  & switching, datacenter, SD-WAN, sécurité...].*
 
 ---
 
@@ -41,11 +39,10 @@
 
 ---
 
-## 🏆 Certifications & formations
+## 🏆 Certifications & Formations
 
-| Certification | Statut |
-| :--- | :--- |
-| CCNP Enterprise |  Obtenue |
+*   **CCNP Enterprise** 
+*   **CCNP Security** 
 
 ---
 
@@ -60,7 +57,6 @@ ou une mise en œuvre de technologies Cisco. *
 
 Chaque projet est conçu à partir de l'émulateur **EVE-NG** (ou GNS3). En plus du fichier PDF de documentation, une vidéo et 
 les fichiers de projet sont disponibles.
-
 
 ---
 
